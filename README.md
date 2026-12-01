@@ -1,1 +1,0 @@
-# Pemrograman_sistem-kecerdasan
